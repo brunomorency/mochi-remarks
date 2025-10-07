@@ -1,0 +1,111 @@
+
+note::before, div.note::before {
+  content: "Note";
+}
+
+tip::before, div.tip::before {
+  content: "Tip";
+}
+
+hint::before, div.hint::before {
+  content: "Hint";
+}
+
+example::before, div.example::before {
+  content: "Example"
+}
+
+important::before, div.important::before {
+  content: "Important";
+}
+
+warning::before, div.warning::before {
+  content: "Warning";
+}
+
+caution::before, div.caution::before {
+  content: "Caution";
+}
+
+/*
+ * Everything below this line defines styles the remark blocks and don't need any changes
+ * if you're just creating a new language version.
+ */
+
+note, tip, hint, example, important, warning, caution,
+div.note, div.tip, div.hint, div.example, div.important, div.warning, div.caution {
+  display: block;
+  border-left-width: 0.25em;
+  border-left-style: solid;
+  margin-top: 1em;
+  padding: 0.5em 0px 0.5em 1em;
+  color: #888;
+}
+
+note .paragraph, tip .paragraph, hint .paragraph, example .paragraph, important .paragraph, warning .paragraph, caution .paragraph,
+div.note .paragraph, div.tip .paragraph, div.hint .paragraph, div.example .paragraph, div.important .paragraph, div.warning .paragraph, div.caution .paragraph {
+  line-height: 1.5em !important;
+}
+
+note::before, tip::before, hint::before, example::before, important::before, warning::before, caution::before,
+div.note::before, div.tip::before, div.hint::before, div.example::before, div.important::before, div.warning::before, div.caution::before {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5em;
+}
+
+note, div.note {
+  border-color: rgb(9, 105, 218);
+}
+
+note::before, div.note::before {
+  color: rgb(9, 105, 218);
+}
+
+tip, div.tip {
+  border-color: rgb(26, 108, 127);
+}
+
+tip::before, div.tip::before {
+  color: rgb(26, 108, 127);
+}
+
+hint, div.hint {
+  border-color: rgb(26, 127, 55);
+}
+
+hint::before, div.hint::before {
+  color: rgb(26, 127, 55);
+}
+
+example, div.example {
+  border-color: rgb(127, 26, 87);
+}
+
+example::before, div.example::before {
+  color: rgb(127, 26, 87);
+}
+
+important, div.important {
+  border-color: rgb(130, 80, 223);
+}
+
+important::before, div.important::before {
+  color: rgb(130, 80, 223);
+}
+
+warning, div.warning {
+  border-color: rgb(154, 103, 0);
+}
+
+warning::before, div.warning::before {
+  color: rgb(154, 103, 0);
+}
+
+caution, div.caution {
+  border-color: rgb(209, 36, 47);
+}
+
+caution::before, div.caution::before {
+  color: rgb(209, 36, 47);
+}
