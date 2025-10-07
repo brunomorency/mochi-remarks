@@ -1,8 +1,8 @@
-# Remarks for Mochi Cards
-CSS styles to add remarks into Mochi cards content. 
+# Remarks for [Mochi Cards](https://mochi.cards)
+CSS styles to add remarks into [Mochi Cards](https://mochi.cards) content. 
 
 ## How to install
-1. From the Mochi cards app, go in the _Appearance_ tab in the settings. 
+1. From the [Mochi](https://mochi.cards) app, go in the _Appearance_ tab in the settings. 
 1. There's a _Custom CSS Theme_ section at the bottom, click _Add theme_ and select the css file with the theme and language titles you want to use
 
 ## How to use
