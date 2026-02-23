@@ -55,5 +55,12 @@ If you don't like these custom tags, you can also use the following format:
 </div>
 ```
 
+In a rendered card, they'll look like this :
+
+> [!TIP]
+> I'm using the French style sheet, use the English one if you want inserted titles in English
+
+![mochi-remarks-rendered](mochi-remarks-rendered.png)
+
 ## Contributing
 Feel free to contribute a translation of titles by copying the style into a new CSS file and chaning the titles at the top.
